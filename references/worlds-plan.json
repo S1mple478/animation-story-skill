@@ -1,0 +1,104 @@
+{
+  "mode": "sample",
+  "fps": 60,
+  "seconds": 15,
+  "language": "en",
+  "speaking": [],
+  "cast": {
+    "25": "Akari • Court envoy",
+    "26": "Ren • Court scholar",
+    "41": "Riku • Sword tutor",
+    "42": "Daichi • Master smith",
+    "45": "Asa • Apprentice",
+    "57": "Leo • Site engineer",
+    "66": "Luis • Road painter",
+    "68": "Enzo • Motorist",
+    "76": "Pia • Signal officer"
+  },
+  "shots": [
+    {
+      "frames": 155,
+      "ids": [
+        "25"
+      ],
+      "action": "Akari lifts the lantern",
+      "camera": "Full figure to lantern-lined bridge",
+      "in": "S0",
+      "out": "S1"
+    },
+    {
+      "frames": 70,
+      "ids": [
+        "25",
+        "26"
+      ],
+      "action": "Ren faces the envoy",
+      "camera": "Open high diagonal across the rail",
+      "in": "S1",
+      "out": "S2"
+    },
+    {
+      "frames": 72,
+      "ids": [
+        "41",
+        "42",
+        "45"
+      ],
+      "action": "Riku opens his eyes",
+      "camera": "Full figure and blade in the courtyard",
+      "in": "S2",
+      "out": "S3"
+    },
+    {
+      "frames": 153,
+      "ids": [
+        "41",
+        "42",
+        "45"
+      ],
+      "action": "Blade separates bamboo",
+      "camera": "Follow-through and room for the landing",
+      "in": "S3",
+      "out": "S4"
+    },
+    {
+      "frames": 88,
+      "ids": [
+        "57",
+        "66"
+      ],
+      "action": "Leo indicates the route",
+      "camera": "High diagonal into a wider two-shot",
+      "in": "S4",
+      "out": "S5"
+    },
+    {
+      "frames": 137,
+      "ids": [
+        "68"
+      ],
+      "action": "Enzo passes the lamps",
+      "camera": "Forward travel with a three-quarter tracking camera",
+      "in": "S5",
+      "out": "S6"
+    },
+    {
+      "frames": 98,
+      "ids": [
+        "76"
+      ],
+      "action": "Pia raises her flag",
+      "camera": "Full signal gesture with the approaching locomotive",
+      "in": "S6",
+      "out": "S7"
+    },
+    {
+      "frames": 127,
+      "ids": [],
+      "action": "Locomotives run side by side",
+      "camera": "Elevated tracking to three-quarter front, fixed lens",
+      "in": "S7",
+      "out": "S8"
+    }
+  ]
+}

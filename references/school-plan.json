@@ -1,0 +1,108 @@
+{
+  "mode": "sample",
+  "fps": 60,
+  "language": "tl",
+  "seconds": 15,
+  "cast": {
+    "17": "Miguel",
+    "18": "Mang Isko",
+    "21": "Nico",
+    "22": "Jay"
+  },
+  "speaking": [],
+  "shots": [
+    {
+      "action": "Mop nudges pencil",
+      "camera": "Steep detail",
+      "ids": [
+        "18"
+      ],
+      "frames": 64,
+      "in": "S0",
+      "out": "S1"
+    },
+    {
+      "action": "Mang Isko cleans",
+      "camera": "Front approach",
+      "ids": [
+        "18",
+        "17"
+      ],
+      "frames": 145,
+      "in": "S1",
+      "out": "S2"
+    },
+    {
+      "action": "Classmates notice the janitor",
+      "camera": "High three-quarter",
+      "ids": [
+        "18",
+        "17",
+        "21",
+        "22"
+      ],
+      "frames": 131,
+      "in": "S2",
+      "out": "S3"
+    },
+    {
+      "action": "Miguel recognizes him",
+      "camera": "Layered over shoulder",
+      "ids": [
+        "18",
+        "17",
+        "21",
+        "22"
+      ],
+      "frames": 125,
+      "in": "S3",
+      "out": "S4"
+    },
+    {
+      "action": "Two pupils begin to laugh",
+      "camera": "Low two-shot",
+      "ids": [
+        "17",
+        "21",
+        "22"
+      ],
+      "frames": 128,
+      "in": "S4",
+      "out": "S5"
+    },
+    {
+      "action": "Miguel lowers his gaze",
+      "camera": "High reaction",
+      "ids": [
+        "18",
+        "17",
+        "21"
+      ],
+      "frames": 76,
+      "in": "S5",
+      "out": "S6"
+    },
+    {
+      "action": "Miguel shakes his head",
+      "camera": "Frontal close",
+      "ids": [
+        "18",
+        "17",
+        "21"
+      ],
+      "frames": 117,
+      "in": "S6",
+      "out": "S7"
+    },
+    {
+      "action": "Mang Isko hears it",
+      "camera": "Reaction push",
+      "ids": [
+        "18"
+      ],
+      "frames": 114,
+      "in": "S7",
+      "out": "S8"
+    }
+  ]
+}

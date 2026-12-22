@@ -1,0 +1,31 @@
+"""Start a new scene project from the user's recording and script."""
+from pathlib import Path
+import argparse,json,math,shutil,subprocess as sp,tempfile,wave
+ap=argparse.ArgumentParser(description=__doc__)
+ap.add_argument('folder',type=Path)
+ap.add_argument('voice',type=Path)
+ap.add_argument('script',type=Path)
+ap.add_argument('--language',choices=['en','tl','mixed'],required=True)
+args=ap.parse_args()
+if args.folder.exists():ap.error('Use a new project folder.')
+args.script.read_text(encoding='utf-8-sig')
+args.folder.parent.mkdir(parents=True,exist_ok=True)
+with tempfile.TemporaryDirectory(dir=args.folder.parent) as tmp:
+ d=Path(tmp)
+ def ff(*flags):sp.run(['ffmpeg','-nostdin','-v','error',*flags],check=True)
+ ff('-i',args.voice,'-map','0:a:0','-ar','48000','-ac','1','-c:a','pcm_s16le',d/'take.wav')
+ with wave.open(str(d/'take.wav')) as f: samples=f.getnframes()
+ length=math.ceil(samples/48000)
+ if length<=0 or length>180 or 15<length<60:ap.error('Use a 10–15 s excerpt or a 60–180 s episode. Preserve the original recording.')
+ length=max(10,length)
+ ff('-i',d/'take.wav','-af','apad','-t',str(length),d/'voice.wav')
+ shutil.copy2(args.script,d/'story.txt')
+ (d/'tracks').mkdir()
+ (d/'plan.json').write_text(json.dumps(dict(mode='sample' if length<=15 else 'episode',seconds=length,fps=60,language=args.language,cast={},speaking=[],shots=[]),indent=2))
+ (d/'dialogue.json').write_text('[]')
+ (d/'take.wav').unlink()
+ (d/'project').mkdir()
+ for p in list(d.iterdir()):
+    if p.name!='project':p.rename(d/'project'/p.name)
+ (d/'project').rename(args.folder)
+ print('Prepared',length*60,'frames. Author shots, dialogue keys, scene code and sound before rendering.')

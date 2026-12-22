@@ -1,0 +1,2360 @@
+{
+ "3": [
+  {
+   "beat": 1,
+   "description": "Veranda medium front / ease closer to the hand",
+   "source_frame": 0,
+   "frames60": 46,
+   "view": "front",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    3.48,
+    2.82
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.9,
+    2.35
+   ]
+  },
+  {
+   "beat": 2,
+   "description": "Follow throw right / track the moving leaf and tree",
+   "source_frame": 23,
+   "frames60": 106,
+   "view": "follow",
+   "yaw_deg": 54.0,
+   "elevation_deg": [
+    0.0,
+    0.0
+   ],
+   "span": [
+    2.1,
+    2.4
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.924,
+   "reference_span": [
+    2.1,
+    2.4
+   ]
+  },
+  {
+   "beat": 3,
+   "description": "Chamber frontal / single against patterned gold",
+   "source_frame": 76,
+   "frames60": 18,
+   "view": "front",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    2.48,
+    2.48
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.0,
+    1.96
+   ]
+  },
+  {
+   "beat": 4,
+   "description": "Side whip / reveal the seated rival",
+   "source_frame": 85,
+   "frames60": 42,
+   "view": "sweep",
+   "yaw_deg": 8.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    2.3,
+    2.3
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.3,
+    2.3
+   ]
+  },
+  {
+   "beat": 5,
+   "description": "Corridor vanishing point / pursue the projectile",
+   "source_frame": 106,
+   "frames60": 68,
+   "view": "axis",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    3.503,
+    2.26
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    3.1,
+    2.0
+   ]
+  },
+  {
+   "beat": 6,
+   "description": "Candle insert / settle on the glow",
+   "source_frame": 140,
+   "frames60": 38,
+   "view": "detail",
+   "yaw_deg": 17.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    1.1,
+    0.86
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    1.1,
+    0.86
+   ]
+  },
+  {
+   "beat": 7,
+   "description": "Bridge three-quarter / walk beside the figure",
+   "source_frame": 159,
+   "frames60": 54,
+   "view": "follow",
+   "yaw_deg": 38.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    4.14,
+    3.91
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    3.6,
+    3.4
+   ]
+  },
+  {
+   "beat": 8,
+   "description": "Rise and retreat / center the full bridge at sunset",
+   "source_frame": 186,
+   "frames60": 130,
+   "view": "rise",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    4,
+    21.0
+   ],
+   "span": [
+    3.2,
+    9.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.769,
+   "reference_span": [
+    3.2,
+    9.0
+   ]
+  },
+  {
+   "beat": 9,
+   "description": "High group view / two figures at the gap",
+   "source_frame": 251,
+   "frames60": 56,
+   "view": "high",
+   "yaw_deg": 31.0,
+   "elevation_deg": [
+    38.0,
+    38.0
+   ],
+   "span": [
+    6.3,
+    7.1
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.932,
+   "reference_span": [
+    6.3,
+    7.1
+   ]
+  },
+  {
+   "beat": 10,
+   "description": "Reverse frontal / banner framed by guards",
+   "source_frame": 279,
+   "frames60": 178,
+   "view": "reverse",
+   "yaw_deg": -5.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    3.712,
+    5.104
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.879,
+   "reference_span": [
+    3.2,
+    4.4
+   ]
+  },
+  {
+   "beat": 11,
+   "description": "Chamber wide / maintain desk and lamp in foreground",
+   "source_frame": 368,
+   "frames60": 132,
+   "view": "group",
+   "yaw_deg": -14.0,
+   "elevation_deg": [
+    7.0,
+    7.0
+   ],
+   "span": [
+    6.384,
+    5.814
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.18,
+   "reference_span": [
+    5.6,
+    5.1
+   ]
+  },
+  {
+   "beat": 12,
+   "description": "Snap to square target / hold the point of impact",
+   "source_frame": 434,
+   "frames60": 138,
+   "view": "insert",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    2.7,
+    1.12
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.438,
+   "reference_span": [
+    2.7,
+    1.12
+   ]
+  },
+  {
+   "beat": 13,
+   "description": "Reflection match / pull out of the eyeglass lens",
+   "source_frame": 503,
+   "frames60": 174,
+   "view": "match",
+   "yaw_deg": -3.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    0.74,
+    2.18
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 0.779,
+   "reference_span": [
+    0.74,
+    2.18
+   ]
+  },
+  {
+   "beat": 14,
+   "description": "Widen to the robe and wooden desk",
+   "source_frame": 590,
+   "frames60": 60,
+   "view": "pull",
+   "yaw_deg": 5.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    2.18,
+    3.6
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.079,
+   "reference_span": [
+    2.18,
+    3.6
+   ]
+  },
+  {
+   "beat": 15,
+   "description": "Horizontal wipe / court entrance two-shot",
+   "source_frame": 620,
+   "frames60": 172,
+   "view": "sweep",
+   "yaw_deg": 12.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    4.0,
+    4.1
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.042,
+   "reference_span": [
+    4.0,
+    4.1
+   ]
+  },
+  {
+   "beat": 16,
+   "description": "Vertical sweep / moon and water establish night",
+   "source_frame": 706,
+   "frames60": 192,
+   "view": "tilt",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2,
+    6.0
+   ],
+   "span": [
+    7.0,
+    7.5
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.725,
+   "reference_span": [
+    7.0,
+    7.5
+   ]
+  },
+  {
+   "beat": 17,
+   "description": "Petal wipe / centered torch procession",
+   "source_frame": 802,
+   "frames60": 222,
+   "view": "axis",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    5.763,
+    4.407
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.257,
+   "reference_span": [
+    5.1,
+    3.9
+   ]
+  },
+  {
+   "beat": 18,
+   "description": "Look up at moon / falling petal becomes foreground",
+   "source_frame": 913,
+   "frames60": 114,
+   "view": "tilt",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2,
+    -24.0
+   ],
+   "span": [
+    4.1,
+    2.5
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    4.1,
+    2.5
+   ]
+  },
+  {
+   "beat": 19,
+   "description": "Over shoulder / opposing figures share the bridge axis",
+   "source_frame": 970,
+   "frames60": 132,
+   "view": "shoulder",
+   "yaw_deg": 17.0,
+   "elevation_deg": [
+    5.0,
+    5.0
+   ],
+   "span": [
+    6.498,
+    6.042
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.84,
+   "reference_span": [
+    5.7,
+    5.3
+   ]
+  },
+  {
+   "beat": 20,
+   "description": "Follow projectile / swing sideways along the rail",
+   "source_frame": 1036,
+   "frames60": 108,
+   "view": "follow",
+   "yaw_deg": 77.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    2.4,
+    2.2
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.4,
+    2.2
+   ]
+  },
+  {
+   "beat": 21,
+   "description": "Twin silhouettes against moon / converge into sparks",
+   "source_frame": 1090,
+   "frames60": 116,
+   "view": "side",
+   "yaw_deg": 85.0,
+   "elevation_deg": [
+    -4.0,
+    -4.0
+   ],
+   "span": [
+    6.9,
+    5.52
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.166,
+   "reference_span": [
+    6.0,
+    4.8
+   ]
+  },
+  {
+   "beat": 22,
+   "description": "Energy ring insert / two paths separate",
+   "source_frame": 1148,
+   "frames60": 142,
+   "view": "insert",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    0.0,
+    0.0
+   ],
+   "span": [
+    1.9,
+    2.1
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    1.9,
+    2.1
+   ]
+  },
+  {
+   "beat": 23,
+   "description": "Track down to wood / low impact angle",
+   "source_frame": 1219,
+   "frames60": 128,
+   "view": "low",
+   "yaw_deg": 53.0,
+   "elevation_deg": [
+    -8.0,
+    -8.0
+   ],
+   "span": [
+    2.24,
+    1.568
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.859,
+   "reference_span": [
+    2.0,
+    1.4
+   ]
+  },
+  {
+   "beat": 24,
+   "description": "Dive to engraved detail / sweep between the two halves",
+   "source_frame": 1283,
+   "frames60": 218,
+   "view": "dive",
+   "yaw_deg": -16.0,
+   "elevation_deg": [
+    58,
+    59.0
+   ],
+   "span": [
+    1.8,
+    0.72
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 0.791,
+   "reference_span": [
+    1.8,
+    0.72
+   ]
+  },
+  {
+   "beat": 25,
+   "description": "Flash to workshop / centered round window and three figures",
+   "source_frame": 1392,
+   "frames60": 294,
+   "view": "group",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.099,
+    5.814
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.732,
+   "reference_span": [
+    5.35,
+    5.1
+   ]
+  },
+  {
+   "beat": 26,
+   "description": "Lens match / pull away from the circular window",
+   "source_frame": 1539,
+   "frames60": 102,
+   "view": "match",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    1.15,
+    4.7
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 0.918,
+   "reference_span": [
+    1.15,
+    4.7
+   ]
+  },
+  {
+   "beat": 27,
+   "description": "Retreat along centerline / full group bow",
+   "source_frame": 1590,
+   "frames60": 170,
+   "view": "pull",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    4.7,
+    6.9
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.679,
+   "reference_span": [
+    4.7,
+    6.9
+   ]
+  }
+ ],
+ "4": [
+  {
+   "beat": 1,
+   "description": "Wide courtyard / lateral track with forward step",
+   "source_frame": 0,
+   "frames60": 210,
+   "view": "follow",
+   "yaw_deg": 65.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.555,
+    6.095
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.7,
+    5.3
+   ]
+  },
+  {
+   "beat": 2,
+   "description": "Follow through / hold on the unsuccessful cut",
+   "source_frame": 105,
+   "frames60": 166,
+   "view": "side",
+   "yaw_deg": 71.0,
+   "elevation_deg": [
+    5.0,
+    5.0
+   ],
+   "span": [
+    5.06,
+    5.29
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    4.4,
+    4.6
+   ]
+  },
+  {
+   "beat": 3,
+   "description": "Forge wide / glowing furnace behind anvil",
+   "source_frame": 188,
+   "frames60": 248,
+   "view": "group",
+   "yaw_deg": -12.0,
+   "elevation_deg": [
+    9.0,
+    9.0
+   ],
+   "span": [
+    7.296,
+    6.498
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    6.4,
+    5.7
+   ]
+  },
+  {
+   "beat": 4,
+   "description": "Lateral whip to bench / low tool-height view",
+   "source_frame": 312,
+   "frames60": 174,
+   "view": "sweep",
+   "yaw_deg": 59.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    2.7,
+    2.3
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.099,
+   "reference_span": [
+    2.7,
+    2.3
+   ]
+  },
+  {
+   "beat": 5,
+   "description": "Courtyard reset / eye-level action and crowd",
+   "source_frame": 399,
+   "frames60": 214,
+   "view": "side",
+   "yaw_deg": 69.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.555,
+    6.268
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.047,
+   "reference_span": [
+    5.7,
+    5.45
+   ]
+  },
+  {
+   "beat": 6,
+   "description": "Bench reset / shorten repeated work",
+   "source_frame": 506,
+   "frames60": 40,
+   "view": "detail",
+   "yaw_deg": -15.0,
+   "elevation_deg": [
+    11.0,
+    11.0
+   ],
+   "span": [
+    2.3,
+    2.2
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.3,
+    2.2
+   ]
+  },
+  {
+   "beat": 7,
+   "description": "Wide retry / same obstacle position",
+   "source_frame": 526,
+   "frames60": 54,
+   "view": "side",
+   "yaw_deg": 69.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.555,
+    6.268
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.7,
+    5.45
+   ]
+  },
+  {
+   "beat": 8,
+   "description": "Forge cutaway / short hammer beat",
+   "source_frame": 553,
+   "frames60": 40,
+   "view": "detail",
+   "yaw_deg": -15.0,
+   "elevation_deg": [
+    11.0,
+    11.0
+   ],
+   "span": [
+    2.3,
+    2.2
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.3,
+    2.2
+   ]
+  },
+  {
+   "beat": 9,
+   "description": "Wide retry / repeat the established axis",
+   "source_frame": 573,
+   "frames60": 72,
+   "view": "side",
+   "yaw_deg": 69.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.555,
+    6.268
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.041,
+   "reference_span": [
+    5.7,
+    5.45
+   ]
+  },
+  {
+   "beat": 10,
+   "description": "Pan to bystanders / puzzled half-height reaction",
+   "source_frame": 609,
+   "frames60": 134,
+   "view": "sweep",
+   "yaw_deg": 15.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    4.5,
+    4.2
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.057,
+   "reference_span": [
+    4.5,
+    4.2
+   ]
+  },
+  {
+   "beat": 11,
+   "description": "Medium hero / grip and swept blade in front",
+   "source_frame": 676,
+   "frames60": 104,
+   "view": "front",
+   "yaw_deg": 10.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    2.76,
+    3.24
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.903,
+   "reference_span": [
+    2.3,
+    2.7
+   ]
+  },
+  {
+   "beat": 12,
+   "description": "Slash arc / return to full-body stance",
+   "source_frame": 728,
+   "frames60": 68,
+   "view": "side",
+   "yaw_deg": 69.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    4.6,
+    6.555
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    4.0,
+    5.7
+   ]
+  },
+  {
+   "beat": 13,
+   "description": "Two-shot reveal / center bamboo and second pupil",
+   "source_frame": 762,
+   "frames60": 102,
+   "view": "group",
+   "yaw_deg": -10.0,
+   "elevation_deg": [
+    5.0,
+    5.0
+   ],
+   "span": [
+    5.928,
+    5.7
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.2,
+    5.0
+   ]
+  },
+  {
+   "beat": 14,
+   "description": "Fast pan / laughing group",
+   "source_frame": 813,
+   "frames60": 76,
+   "view": "sweep",
+   "yaw_deg": 11.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    3.7,
+    3.7
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    3.7,
+    3.7
+   ]
+  },
+  {
+   "beat": 15,
+   "description": "Lateral tracking / split stalks open in sequence",
+   "source_frame": 851,
+   "frames60": 154,
+   "view": "follow",
+   "yaw_deg": 76.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    6.555,
+    5.98
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.7,
+    5.2
+   ]
+  },
+  {
+   "beat": 16,
+   "description": "Crowd reaction / return to the forge-side axis",
+   "source_frame": 928,
+   "frames60": 102,
+   "view": "reverse",
+   "yaw_deg": -9.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    3.944,
+    3.886
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.058,
+   "reference_span": [
+    3.4,
+    3.35
+   ]
+  },
+  {
+   "beat": 17,
+   "description": "Cutaway diagram / fixed macro of blade and vertical fibers",
+   "source_frame": 979,
+   "frames60": 200,
+   "view": "macro",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    0.0,
+    0.0
+   ],
+   "span": [
+    0.78,
+    0.78
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.047,
+   "reference_span": [
+    0.78,
+    0.78
+   ]
+  },
+  {
+   "beat": 18,
+   "description": "Full courtyard / reset scale to human height",
+   "source_frame": 1079,
+   "frames60": 178,
+   "view": "group",
+   "yaw_deg": -9.0,
+   "elevation_deg": [
+    5.0,
+    5.0
+   ],
+   "span": [
+    6.84,
+    6.612
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.053,
+   "reference_span": [
+    6.0,
+    5.8
+   ]
+  },
+  {
+   "beat": 19,
+   "description": "Macro demonstration / arrow follows angled edge",
+   "source_frame": 1168,
+   "frames60": 274,
+   "view": "macro",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    0.0,
+    0.0
+   ],
+   "span": [
+    0.71,
+    0.71
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.059,
+   "reference_span": [
+    0.71,
+    0.71
+   ]
+  },
+  {
+   "beat": 20,
+   "description": "Diagonal glint / release the cut",
+   "source_frame": 1305,
+   "frames60": 92,
+   "view": "insert",
+   "yaw_deg": 30.0,
+   "elevation_deg": [
+    -2.0,
+    -2.0
+   ],
+   "span": [
+    1.0,
+    1.2
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "beat": 21,
+   "description": "Wide payoff / pan with pupil through falling stalks",
+   "source_frame": 1351,
+   "frames60": 164,
+   "view": "follow",
+   "yaw_deg": 72.0,
+   "elevation_deg": [
+    5.0,
+    5.0
+   ],
+   "span": [
+    6.555,
+    7.015
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.7,
+    6.1
+   ]
+  }
+ ],
+ "5": [
+  {
+   "beat": 1,
+   "description": "Road-level group / reveal surface unfurling behind crew",
+   "source_frame": 0,
+   "frames60": 68,
+   "view": "low",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    -3.0,
+    -3.0
+   ],
+   "span": [
+    4.928,
+    5.936
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    4.4,
+    5.3
+   ]
+  },
+  {
+   "beat": 2,
+   "description": "Climb and retreat / S bend into skyline",
+   "source_frame": 34,
+   "frames60": 188,
+   "view": "rise",
+   "yaw_deg": 16.0,
+   "elevation_deg": [
+    4,
+    49.0
+   ],
+   "span": [
+    5.0,
+    26.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.799,
+   "reference_span": [
+    5.0,
+    26.0
+   ]
+  },
+  {
+   "beat": 3,
+   "description": "Push toward the pair / horizon remains level",
+   "source_frame": 128,
+   "frames60": 192,
+   "view": "push",
+   "yaw_deg": 4.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    8.12,
+    4.292
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.114,
+   "reference_span": [
+    7.0,
+    3.7
+   ]
+  },
+  {
+   "beat": 4,
+   "description": "Front two-shot / point toward the field",
+   "source_frame": 224,
+   "frames60": 56,
+   "view": "front",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    4.44,
+    4.44
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    3.7,
+    3.7
+   ]
+  },
+  {
+   "beat": 5,
+   "description": "Lateral whip to aerial / geometric crop rows",
+   "source_frame": 252,
+   "frames60": 72,
+   "view": "high",
+   "yaw_deg": 25.0,
+   "elevation_deg": [
+    69.0,
+    69.0
+   ],
+   "span": [
+    16.0,
+    23.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.062,
+   "reference_span": [
+    16.0,
+    23.0
+   ]
+  },
+  {
+   "beat": 6,
+   "description": "Match miniature to tabletop / withdraw into council chamber",
+   "source_frame": 288,
+   "frames60": 192,
+   "view": "match",
+   "yaw_deg": 1.0,
+   "elevation_deg": [
+    31.0,
+    31.0
+   ],
+   "span": [
+    2.2,
+    8.0
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.2,
+    8.0
+   ]
+  },
+  {
+   "beat": 7,
+   "description": "Reverse on drawing hand / red line crosses map",
+   "source_frame": 384,
+   "frames60": 156,
+   "view": "reverse",
+   "yaw_deg": -28.0,
+   "elevation_deg": [
+    46.0,
+    46.0
+   ],
+   "span": [
+    3.48,
+    2.598
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.084,
+   "reference_span": [
+    3.0,
+    2.24
+   ]
+  },
+  {
+   "beat": 8,
+   "description": "Pass through map / field at horizon height",
+   "source_frame": 462,
+   "frames60": 98,
+   "view": "dive",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    58,
+    4.0
+   ],
+   "span": [
+    1.4,
+    7.0
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 0.882,
+   "reference_span": [
+    1.4,
+    7.0
+   ]
+  },
+  {
+   "beat": 9,
+   "description": "Axial road reveal / foreground lane markings advance",
+   "source_frame": 511,
+   "frames60": 146,
+   "view": "axis",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    6.78,
+    5.876
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    6.0,
+    5.2
+   ]
+  },
+  {
+   "beat": 10,
+   "description": "Track into the distance / lamps and median repeat",
+   "source_frame": 584,
+   "frames60": 120,
+   "view": "axis",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    7.91,
+    6.893
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.068,
+   "reference_span": [
+    7.0,
+    6.1
+   ]
+  },
+  {
+   "beat": 11,
+   "description": "Fast forward move / settle on the gold monument",
+   "source_frame": 644,
+   "frames60": 192,
+   "view": "push",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    8.0,
+    3.4
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.462,
+   "reference_span": [
+    8.0,
+    3.4
+   ]
+  },
+  {
+   "beat": 12,
+   "description": "Pull up to winding road / compare its length",
+   "source_frame": 740,
+   "frames60": 152,
+   "view": "rise",
+   "yaw_deg": 26.0,
+   "elevation_deg": [
+    4,
+    51.0
+   ],
+   "span": [
+    6.0,
+    24.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.622,
+   "reference_span": [
+    6.0,
+    24.0
+   ]
+  },
+  {
+   "beat": 13,
+   "description": "Cut to straight road / three-quarter truck approach",
+   "source_frame": 816,
+   "frames60": 208,
+   "view": "follow",
+   "yaw_deg": 30.0,
+   "elevation_deg": [
+    9.0,
+    9.0
+   ],
+   "span": [
+    8.05,
+    5.75
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.122,
+   "reference_span": [
+    7.0,
+    5.0
+   ]
+  },
+  {
+   "beat": 14,
+   "description": "Track side-on / truck leaves road",
+   "source_frame": 920,
+   "frames60": 98,
+   "view": "side",
+   "yaw_deg": 85.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    6.095,
+    5.865
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.086,
+   "reference_span": [
+    5.3,
+    5.1
+   ]
+  },
+  {
+   "beat": 15,
+   "description": "High following view / car runs through flowers",
+   "source_frame": 969,
+   "frames60": 128,
+   "view": "high",
+   "yaw_deg": 34.0,
+   "elevation_deg": [
+    52.0,
+    52.0
+   ],
+   "span": [
+    8.0,
+    4.4
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.593,
+   "reference_span": [
+    8.0,
+    4.4
+   ]
+  },
+  {
+   "beat": 16,
+   "description": "High return to curved road / fly down centerline",
+   "source_frame": 1033,
+   "frames60": 162,
+   "view": "dive",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    58,
+    3.0
+   ],
+   "span": [
+    17.0,
+    6.0
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    17.0,
+    6.0
+   ]
+  },
+  {
+   "beat": 17,
+   "description": "Front tracking / convertible approaches the viewer",
+   "source_frame": 1114,
+   "frames60": 190,
+   "view": "vehicle",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    6.24,
+    5.4912
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.899,
+   "reference_span": [
+    5.2,
+    5.7
+   ]
+  },
+  {
+   "beat": 18,
+   "description": "Close on driver / keep steering wheel in frame",
+   "source_frame": 1209,
+   "frames60": 170,
+   "view": "vehicle",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    4.95,
+    4.32
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.056,
+   "reference_span": [
+    3.4,
+    2.6
+   ]
+  },
+  {
+   "beat": 19,
+   "description": "Whip past fields / side profile with monument",
+   "source_frame": 1294,
+   "frames60": 100,
+   "view": "sweep",
+   "yaw_deg": 80.0,
+   "elevation_deg": [
+    6.0,
+    6.0
+   ],
+   "span": [
+    5.0,
+    4.9
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.25,
+   "reference_span": [
+    5.0,
+    4.9
+   ]
+  },
+  {
+   "beat": 20,
+   "description": "Front tracking / second car and driver reaction",
+   "source_frame": 1344,
+   "frames60": 212,
+   "view": "vehicle",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    5.52,
+    4.8576
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.801,
+   "reference_span": [
+    4.6,
+    5.3
+   ]
+  },
+  {
+   "beat": 21,
+   "description": "Pull back into the map / tall interior reveal",
+   "source_frame": 1450,
+   "frames60": 250,
+   "view": "match",
+   "yaw_deg": 13.0,
+   "elevation_deg": [
+    25.0,
+    25.0
+   ],
+   "span": [
+    1.1,
+    6.5
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 1.097,
+   "reference_span": [
+    1.1,
+    6.5
+   ]
+  },
+  {
+   "beat": 22,
+   "description": "Dive from map into road / road roll crosses the frame",
+   "source_frame": 1575,
+   "frames60": 74,
+   "view": "dive",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    58,
+    4.0
+   ],
+   "span": [
+    1.2,
+    6.3
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    1.2,
+    6.3
+   ]
+  },
+  {
+   "beat": 23,
+   "description": "Wide rear view / dust settles on road",
+   "source_frame": 1612,
+   "frames60": 70,
+   "view": "rear",
+   "yaw_deg": 177.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    7.84,
+    8.512
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.162,
+   "reference_span": [
+    7.0,
+    7.6
+   ]
+  }
+ ],
+ "6": [
+  {
+   "beat": 1,
+   "description": "Low track along wagon / pull aside to reveal locomotive",
+   "source_frame": 0,
+   "frames60": 160,
+   "view": "low",
+   "yaw_deg": 32.0,
+   "elevation_deg": [
+    -4.0,
+    -4.0
+   ],
+   "span": [
+    6.496,
+    4.144
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.473,
+   "reference_span": [
+    5.8,
+    3.7
+   ]
+  },
+  {
+   "beat": 2,
+   "description": "Eye-level three-shot / hold the brass engine behind",
+   "source_frame": 80,
+   "frames60": 284,
+   "view": "group",
+   "yaw_deg": 7.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    6.27,
+    6.156
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    5.5,
+    5.4
+   ]
+  },
+  {
+   "beat": 3,
+   "description": "Push to two workers / open clipboard fills lower center",
+   "source_frame": 222,
+   "frames60": 152,
+   "view": "push",
+   "yaw_deg": -11.0,
+   "elevation_deg": [
+    4.0,
+    4.0
+   ],
+   "span": [
+    5.568,
+    3.712
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.089,
+   "reference_span": [
+    4.8,
+    3.2
+   ]
+  },
+  {
+   "beat": 4,
+   "description": "Whip along carriage / use dark car body as wipe",
+   "source_frame": 298,
+   "frames60": 90,
+   "view": "sweep",
+   "yaw_deg": 72.0,
+   "elevation_deg": [
+    6.0,
+    6.0
+   ],
+   "span": [
+    2.8,
+    3.4
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.8,
+    3.4
+   ]
+  },
+  {
+   "beat": 5,
+   "description": "Front on officer / rails point at engine face",
+   "source_frame": 343,
+   "frames60": 86,
+   "view": "front",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    2.0,
+    2.0
+   ],
+   "span": [
+    3.72,
+    2.976
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.082,
+   "reference_span": [
+    3.1,
+    2.48
+   ]
+  },
+  {
+   "beat": 6,
+   "description": "Upward wipe / change time and camp geography",
+   "source_frame": 386,
+   "frames60": 46,
+   "view": "tilt",
+   "yaw_deg": 6.0,
+   "elevation_deg": [
+    2,
+    -32.0
+   ],
+   "span": [
+    6.4,
+    7.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    6.4,
+    7.0
+   ]
+  },
+  {
+   "beat": 7,
+   "description": "Elevated camp wide / descend toward lantern and tent",
+   "source_frame": 409,
+   "frames60": 330,
+   "view": "descend",
+   "yaw_deg": 32.0,
+   "elevation_deg": [
+    42,
+    15.0
+   ],
+   "span": [
+    11.0,
+    6.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.076,
+   "reference_span": [
+    11.0,
+    6.0
+   ]
+  },
+  {
+   "beat": 8,
+   "description": "Walk toward tent / isolate the two speakers in warm light",
+   "source_frame": 574,
+   "frames60": 354,
+   "view": "follow",
+   "yaw_deg": 7.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    5.865,
+    3.565
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.432,
+   "reference_span": [
+    5.1,
+    3.1
+   ]
+  },
+  {
+   "beat": 9,
+   "description": "Push through bright opening / headlamp match",
+   "source_frame": 751,
+   "frames60": 60,
+   "view": "match",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    1.45,
+    0.74
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    1.45,
+    0.74
+   ]
+  },
+  {
+   "beat": 10,
+   "description": "Locomotive front / approach with steam",
+   "source_frame": 781,
+   "frames60": 102,
+   "view": "axis",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    0.0,
+    0.0
+   ],
+   "span": [
+    5.537,
+    4.746
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.059,
+   "reference_span": [
+    4.9,
+    4.2
+   ]
+  },
+  {
+   "beat": 11,
+   "description": "High three-quarter / establish parallel routes",
+   "source_frame": 832,
+   "frames60": 90,
+   "view": "high",
+   "yaw_deg": 34.0,
+   "elevation_deg": [
+    40.0,
+    40.0
+   ],
+   "span": [
+    10.8,
+    10.1
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.047,
+   "reference_span": [
+    10.8,
+    10.1
+   ]
+  },
+  {
+   "beat": 12,
+   "description": "Track cab side / officer leans out",
+   "source_frame": 877,
+   "frames60": 174,
+   "view": "side",
+   "yaw_deg": 79.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    3.967,
+    3.622
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    3.45,
+    3.15
+   ]
+  },
+  {
+   "beat": 13,
+   "description": "Overhead pursuit / keep two tracks legible",
+   "source_frame": 964,
+   "frames60": 128,
+   "view": "overhead",
+   "yaw_deg": 0.0,
+   "elevation_deg": [
+    82.0,
+    82.0
+   ],
+   "span": [
+    11.4,
+    10.6
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.72,
+   "reference_span": [
+    11.4,
+    10.6
+   ]
+  },
+  {
+   "beat": 14,
+   "description": "Follow track detail / sparks advance toward engine",
+   "source_frame": 1028,
+   "frames60": 188,
+   "view": "low",
+   "yaw_deg": 15.0,
+   "elevation_deg": [
+    -3.0,
+    -3.0
+   ],
+   "span": [
+    2.2,
+    2.4
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.942,
+   "reference_span": [
+    2.2,
+    2.4
+   ]
+  },
+  {
+   "beat": 15,
+   "description": "Flash and steam / widen toward wagon",
+   "source_frame": 1122,
+   "frames60": 130,
+   "view": "pull",
+   "yaw_deg": 28.0,
+   "elevation_deg": [
+    8.0,
+    8.0
+   ],
+   "span": [
+    3.1,
+    6.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.17,
+   "reference_span": [
+    3.1,
+    6.0
+   ]
+  },
+  {
+   "beat": 16,
+   "description": "Low impact angle / debris crosses sky",
+   "source_frame": 1187,
+   "frames60": 134,
+   "view": "low",
+   "yaw_deg": 61.0,
+   "elevation_deg": [
+    -14.0,
+    -14.0
+   ],
+   "span": [
+    5.264,
+    6.104
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    4.7,
+    5.45
+   ]
+  },
+  {
+   "beat": 17,
+   "description": "Reverse down rails / two engine faces",
+   "source_frame": 1254,
+   "frames60": 188,
+   "view": "reverse",
+   "yaw_deg": -8.0,
+   "elevation_deg": [
+    1.0,
+    1.0
+   ],
+   "span": [
+    10.208,
+    9.628
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    8.8,
+    8.3
+   ]
+  },
+  {
+   "beat": 18,
+   "description": "High angle return / glow and moving dust",
+   "source_frame": 1348,
+   "frames60": 102,
+   "view": "high",
+   "yaw_deg": 31.0,
+   "elevation_deg": [
+    51.0,
+    51.0
+   ],
+   "span": [
+    10.0,
+    12.0
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.84,
+   "reference_span": [
+    10.0,
+    12.0
+   ]
+  },
+  {
+   "beat": 19,
+   "description": "Low roadside / airborne wagon silhouettes",
+   "source_frame": 1399,
+   "frames60": 66,
+   "view": "low",
+   "yaw_deg": 72.0,
+   "elevation_deg": [
+    -16.0,
+    -16.0
+   ],
+   "span": [
+    6.048,
+    6.832
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 1.072,
+   "reference_span": [
+    5.4,
+    6.1
+   ]
+  },
+  {
+   "beat": 20,
+   "description": "Tilt through sky / dawn reset",
+   "source_frame": 1432,
+   "frames60": 44,
+   "view": "tilt",
+   "yaw_deg": 5.0,
+   "elevation_deg": [
+    2,
+    -28.0
+   ],
+   "span": [
+    6.0,
+    6.45
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    6.0,
+    6.45
+   ]
+  },
+  {
+   "beat": 21,
+   "description": "Workers with open case / book-sized insert",
+   "source_frame": 1454,
+   "frames60": 62,
+   "view": "detail",
+   "yaw_deg": 2.0,
+   "elevation_deg": [
+    7.0,
+    7.0
+   ],
+   "span": [
+    2.86,
+    2.63
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": null,
+   "reference_span": [
+    2.86,
+    2.63
+   ]
+  },
+  {
+   "beat": 22,
+   "description": "Lateral reveal / brass engine and officer",
+   "source_frame": 1485,
+   "frames60": 104,
+   "view": "sweep",
+   "yaw_deg": 18.0,
+   "elevation_deg": [
+    3.0,
+    3.0
+   ],
+   "span": [
+    3.1,
+    4.9
+   ],
+   "focus_fraction": [
+    0.08,
+    0.49
+   ],
+   "estimated_peak_ratio": 0.826,
+   "reference_span": [
+    3.1,
+    4.9
+   ]
+  },
+  {
+   "beat": 23,
+   "description": "Pull back to wagon / hold the final tableau",
+   "source_frame": 1537,
+   "frames60": 116,
+   "view": "pull",
+   "yaw_deg": 12.0,
+   "elevation_deg": [
+    6.0,
+    6.0
+   ],
+   "span": [
+    5.0,
+    6.3
+   ],
+   "focus_fraction": [
+    0.04,
+    0.96
+   ],
+   "estimated_peak_ratio": 0.9,
+   "reference_span": [
+    5.0,
+    6.3
+   ]
+  }
+ ]
+}

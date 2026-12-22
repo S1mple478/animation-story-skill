@@ -1,0 +1,95 @@
+film,start_frame,end_exclusive,in_seconds,out_seconds,camera_and_action,median_luma,median_HSV_percent,strongest_readable_0.4s_start,apparent_scale_ratio
+3,0,23,0.0,0.767,Veranda medium front / ease closer to the hand,59.3,43.4,,
+3,23,76,0.767,2.533,Follow throw right / track the moving leaf and tree,67.8,53.7,30,0.924
+3,76,85,2.533,2.833,Chamber frontal / single against patterned gold,72.7,54.0,,
+3,85,106,2.833,3.533,Side whip / reveal the seated rival,61.8,48.5,,
+3,106,140,3.533,4.667,Corridor vanishing point / pursue the projectile,40.3,48.9,,
+3,140,159,4.667,5.3,Candle insert / settle on the glow,56.6,28.4,,
+3,159,186,5.3,6.2,Bridge three-quarter / walk beside the figure,83.7,46.3,,
+3,186,251,6.2,8.367,Rise and retreat / center the full bridge at sunset,112.6,50.3,226,0.769
+3,251,279,8.367,9.3,High group view / two figures at the gap,118.6,50.7,252,0.932
+3,279,368,9.3,12.267,Reverse frontal / banner framed by guards,94.7,47.6,286,0.879
+3,368,434,12.267,14.467,Chamber wide / maintain desk and lamp in foreground,62.3,53.0,390,1.18
+3,434,503,14.467,16.767,Snap to square target / hold the point of impact,133.1,54.2,449,1.438
+3,503,590,16.767,19.667,Reflection match / pull out of the eyeglass lens,64.1,47.4,574,0.779
+3,590,620,19.667,20.667,Widen to the robe and wooden desk,45.1,52.8,599,1.079
+3,620,706,20.667,23.533,Horizontal wipe / court entrance two-shot,66.6,43.2,681,1.042
+3,706,802,23.533,26.733,Vertical sweep / moon and water establish night,92.7,44.2,725,0.725
+3,802,913,26.733,30.433,Petal wipe / centered torch procession,125.4,32.7,888,1.257
+3,913,970,30.433,32.333,Look up at moon / falling petal becomes foreground,165.5,19.8,,
+3,970,1036,32.333,34.533,Over shoulder / opposing figures share the bridge axis,122.4,34.0,1009,0.84
+3,1036,1090,34.533,36.333,Follow projectile / swing sideways along the rail,125.5,33.1,,
+3,1090,1148,36.333,38.267,Twin silhouettes against moon / converge into sparks,91.5,37.0,1136,1.166
+3,1148,1219,38.267,40.633,Energy ring insert / two paths separate,80.0,40.8,,
+3,1219,1283,40.633,42.767,Track down to wood / low impact angle,96.9,42.0,1244,0.859
+3,1283,1392,42.767,46.4,Dive to engraved detail / sweep between the two halves,93.3,51.0,1329,0.791
+3,1392,1539,46.4,51.3,Flash to workshop / centered round window and three figures,86.4,58.0,1523,0.732
+3,1539,1590,51.3,53.0,Lens match / pull away from the circular window,147.0,25.7,1576,0.918
+3,1590,1675,53.0,55.833,Retreat along centerline / full group bow,127.5,32.4,1596,0.679
+4,0,105,0.0,3.5,Wide courtyard / lateral track with forward step,101.3,40.2,,
+4,105,188,3.5,6.267,Follow through / hold on the unsuccessful cut,103.9,38.5,,
+4,188,312,6.267,10.4,Forge wide / glowing furnace behind anvil,107.3,42.4,,
+4,312,399,10.4,13.3,Lateral whip to bench / low tool-height view,108.3,39.8,366,1.099
+4,399,506,13.3,16.867,Courtyard reset / eye-level action and crowd,101.8,40.8,463,1.047
+4,506,526,16.867,17.533,Bench reset / shorten repeated work,102.9,33.9,,
+4,526,553,17.533,18.433,Wide retry / same obstacle position,100.6,40.6,,
+4,553,573,18.433,19.1,Forge cutaway / short hammer beat,97.4,40.5,,
+4,573,609,19.1,20.3,Wide retry / repeat the established axis,100.6,41.0,597,1.041
+4,609,676,20.3,22.533,Pan to bystanders / puzzled half-height reaction,96.7,39.0,610,1.057
+4,676,728,22.533,24.267,Medium hero / grip and swept blade in front,98.3,37.1,702,0.903
+4,728,762,24.267,25.4,Slash arc / return to full-body stance,97.2,37.4,,
+4,762,813,25.4,27.1,Two-shot reveal / center bamboo and second pupil,94.3,41.8,,
+4,813,851,27.1,28.367,Fast pan / laughing group,93.9,38.1,,
+4,851,928,28.367,30.933,Lateral tracking / split stalks open in sequence,93.0,44.2,,
+4,928,979,30.933,32.633,Crowd reaction / return to the forge-side axis,93.3,40.4,935,1.058
+4,979,1079,32.633,35.967,Cutaway diagram / fixed macro of blade and vertical fibers,130.7,44.4,1038,1.047
+4,1079,1168,35.967,38.933,Full courtyard / reset scale to human height,99.0,40.5,1129,1.053
+4,1168,1305,38.933,43.5,Macro demonstration / arrow follows angled edge,124.1,43.7,1293,1.059
+4,1305,1351,43.5,45.033,Diagonal glint / release the cut,134.8,43.6,,
+4,1351,1433,45.033,47.767,Wide payoff / pan with pupil through falling stalks,95.6,41.6,,
+5,0,34,0.0,1.133,Road-level group / reveal surface unfurling behind crew,122.3,40.3,,
+5,34,128,1.133,4.267,Climb and retreat / S bend into skyline,152.5,42.2,106,0.799
+5,128,224,4.267,7.467,Push toward the pair / horizon remains level,144.8,38.4,176,1.114
+5,224,252,7.467,8.4,Front two-shot / point toward the field,173.7,55.5,,
+5,252,288,8.4,9.6,Lateral whip to aerial / geometric crop rows,182.7,45.0,270,1.062
+5,288,384,9.6,12.8,Match miniature to tabletop / withdraw into council chamber,111.5,68.6,,
+5,384,462,12.8,15.4,Reverse on drawing hand / red line crosses map,116.2,60.5,398,1.084
+5,462,511,15.4,17.033,Pass through map / field at horizon height,181.5,47.0,472,0.882
+5,511,584,17.033,19.467,Axial road reveal / foreground lane markings advance,166.3,38.8,,
+5,584,644,19.467,21.467,Track into the distance / lamps and median repeat,164.8,39.5,622,1.068
+5,644,740,21.467,24.667,Fast forward move / settle on the gold monument,173.6,50.0,691,1.462
+5,740,816,24.667,27.2,Pull up to winding road / compare its length,179.7,47.6,795,0.622
+5,816,920,27.2,30.667,Cut to straight road / three-quarter truck approach,162.7,40.0,872,1.122
+5,920,969,30.667,32.3,Track side-on / truck leaves road,176.1,40.5,946,1.086
+5,969,1033,32.3,34.433,High following view / car runs through flowers,166.5,39.1,979,1.593
+5,1033,1114,34.433,37.133,High return to curved road / fly down centerline,163.6,49.1,,
+5,1114,1209,37.133,40.3,Front tracking / convertible approaches the viewer,135.8,40.8,1121,0.899
+5,1209,1294,40.3,43.133,Close on driver / keep steering wheel in frame,134.0,34.8,1216,1.056
+5,1294,1344,43.133,44.8,Whip past fields / side profile with monument,168.3,48.9,1330,1.25
+5,1344,1450,44.8,48.333,Front tracking / second car and driver reaction,145.5,38.8,1353,0.801
+5,1450,1575,48.333,52.5,Pull back into the map / tall interior reveal,139.3,62.1,1473,1.097
+5,1575,1612,52.5,53.733,Dive from map into road / road roll crosses the frame,144.5,36.3,,
+5,1612,1647,53.733,54.9,Wide rear view / dust settles on road,159.8,26.7,1624,1.162
+6,0,80,0.0,2.667,Low track along wagon / pull aside to reveal locomotive,115.1,40.6,13,1.473
+6,80,222,2.667,7.4,Eye-level three-shot / hold the brass engine behind,120.0,38.0,,
+6,222,298,7.4,9.933,Push to two workers / open clipboard fills lower center,102.1,30.9,240,1.089
+6,298,343,9.933,11.433,Whip along carriage / use dark car body as wipe,105.2,40.1,,
+6,343,386,11.433,12.867,Front on officer / rails point at engine face,120.7,37.7,361,1.082
+6,386,409,12.867,13.633,Upward wipe / change time and camp geography,149.8,31.4,,
+6,409,574,13.633,19.133,Elevated camp wide / descend toward lantern and tent,53.7,53.3,412,1.076
+6,574,751,19.133,25.033,Walk toward tent / isolate the two speakers in warm light,77.1,49.6,738,1.432
+6,751,781,25.033,26.033,Push through bright opening / headlamp match,166.2,40.2,,
+6,781,832,26.033,27.733,Locomotive front / approach with steam,39.8,66.6,802,1.059
+6,832,877,27.733,29.233,High three-quarter / establish parallel routes,37.4,55.7,850,1.047
+6,877,964,29.233,32.133,Track cab side / officer leans out,28.1,83.6,,
+6,964,1028,32.133,34.267,Overhead pursuit / keep two tracks legible,44.3,57.9,1000,0.72
+6,1028,1122,34.267,37.4,Follow track detail / sparks advance toward engine,48.2,47.1,1100,0.942
+6,1122,1187,37.4,39.567,Flash and steam / widen toward wagon,50.1,63.1,1175,1.17
+6,1187,1254,39.567,41.8,Low impact angle / debris crosses sky,34.2,78.2,,
+6,1254,1348,41.8,44.933,Reverse down rails / two engine faces,27.9,83.0,,
+6,1348,1399,44.933,46.633,High angle return / glow and moving dust,45.2,62.4,1373,0.84
+6,1399,1432,46.633,47.733,Low roadside / airborne wagon silhouettes,59.8,55.8,1408,1.072
+6,1432,1454,47.733,48.467,Tilt through sky / dawn reset,99.0,37.0,,
+6,1454,1485,48.467,49.5,Workers with open case / book-sized insert,94.1,37.6,,
+6,1485,1537,49.5,51.233,Lateral reveal / brass engine and officer,92.8,36.9,1520,0.826
+6,1537,1595,51.233,53.167,Pull back to wagon / hold the final tableau,122.4,38.6,1538,0.9
